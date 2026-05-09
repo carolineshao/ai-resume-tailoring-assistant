@@ -104,6 +104,25 @@ Example outputs include:
 
 The Streamlit interface allows users to quickly test resumes against job descriptions using either custom input or sample data.
 
+## Application Interface
+
+### Home Page
+
+![Home Page](screenshots/screenshot_home.png)
+
+---
+
+### Sample Input
+
+![Sample Input](screenshots/screenshot_sample_input.png)
+
+---
+
+### Generated Results
+
+![Results 1](screenshots/screenshot_results_1.png)
+
+![Results 2](screenshots/screenshot_results_2.png)
 ---
 
 # Setup Instructions
